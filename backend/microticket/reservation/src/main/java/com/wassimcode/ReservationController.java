@@ -6,6 +6,9 @@ import org.springframework.web.bind.annotation.RestController;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 
+import java.util.Map;
+
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -19,9 +22,9 @@ public class ReservationController {
     private final ReservationService reservationService;
 
     @PostMapping("/create")
-    public void reserve(@RequestBody ReservationRequest request) {
+    public ResponseEntity<Map<String, String>> reserve(@RequestBody ReservationRequest request) {
         log.info("new reservation has been created", request);
-        reservationService.createReservation(request);
+        return reservationService.createReservation(request);
 
     }
 

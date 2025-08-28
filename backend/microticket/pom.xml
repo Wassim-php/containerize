@@ -12,6 +12,7 @@
     <module>reservation</module>
     <module>ticket</module>
     <module>eureka-server</module>
+    <module>gateway</module>
   </modules>
 
   <name>microticket</name>

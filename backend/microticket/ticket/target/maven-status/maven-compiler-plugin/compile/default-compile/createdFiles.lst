@@ -1,7 +1,0 @@
-com\wassimcode\TicketService.class
-com\wassimcode\Ticket.class
-com\wassimcode\TicketController.class
-com\wassimcode\TicketResponse.class
-com\wassimcode\TicketApplication.class
-com\wassimcode\TicketRepository.class
-com\wassimcode\Ticket$TicketBuilder.class

@@ -1,0 +1,23 @@
+# === MAVEN / SPRING BOOT ===
+target/
+*.jar
+*.war
+*.log
+
+# === ANGULAR ===
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# === ENV FILES ===
+.env
+*.pid
+
+# === IDE / EDITORS ===
+.idea/
+.vscode/
+*.iml
+
+# === SYSTEM FILES ===
+.DS_Store
+Thumbs.db

@@ -1,9 +1,0 @@
-{
-  "java.project.sourcePaths": [
-    "microticket/eureka-server/src/main/java",
-    "microticket/reservation/src/main/java",
-    "microticket/ticket/src/main/java"
-  ],
-  "java.project.outputPath": "target/classes",
-  "java.import.exclusions": ["**/target/**"]
-}
